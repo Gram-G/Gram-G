@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hey, I'm Gram
 
-<!--
-**Gram-G/Gram-G** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Army vet (11B, Airborne) turned cybersecurity student. Working toward a B.S. in Cybersecurity and stacking certs along the way.
 
-Here are some ideas to get you started:
+### What I'm up to
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Studying for CompTIA A+ and Security+ (Tech+ done)
+- Building out a home lab for hands-on practice
+- Documenting projects here as I go
+
+### Beyond the keyboard
+
+Precision rifle shooting, tinkering with gear, gaming. If it involves figuring out how something works, I'm probably into it.
+
+### Goal
+
+Remote cybersecurity work after graduation. One cert and one project at a time.
