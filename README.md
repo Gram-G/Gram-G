@@ -4,7 +4,8 @@ Army vet (11B, Airborne) turned cybersecurity student. Working toward a B.S. in 
 
 ### What I'm up to
 
-- Studying for CompTIA A+ and Security+ (Tech+ done)
+- CompTIA A+ Core 1 done, studying for Core 2
+- Security+ next on the list
 - Building out a home lab for hands-on practice
 - Documenting projects here as I go
 
