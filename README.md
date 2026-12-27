@@ -1,18 +1,15 @@
-## Hey, I'm Gram
+# Graham Gross
 
-Army vet (11B, Airborne) turned cybersecurity student. Working toward a B.S. in Cybersecurity and stacking certs along the way.
+Cybersecurity student at ECPI University (4.0 GPA, expected April 2028) and Army veteran.
 
-### What I'm up to
+**Certifications:** CompTIA Tech+. Security+ in progress.
 
-- CompTIA A+ Core 1 done, studying for Core 2
-- Security+ next on the list
-- Building out a home lab for hands-on practice
-- Documenting projects here as I go
+## Home lab projects
 
-### Beyond the keyboard
+- **Wazuh:** Set up a Wazuh server at home and enrolled a Windows PC as an agent. Beginner, started December 2026.
+- **[netwatch](https://github.com/Gram-G/netwatch):** Windows monitor that sends a phone alert when a new program goes online. Code written with help from Claude, then tested.
+- **[Bjorn](https://github.com/Gram-G/bjorn-homelab):** Raspberry Pi device that runs the open source Bjorn network scanner, which I did not write. Fixed two Python 3.13 compatibility issues.
 
-Precision rifle shooting, tinkering with gear, gaming. If it involves figuring out how something works, I'm probably into it.
+## Looking for
 
-### Goal
-
-Remote cybersecurity work after graduation. One cert and one project at a time.
+Part-time remote SOC or security monitoring work.
